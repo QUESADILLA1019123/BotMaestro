@@ -281,6 +281,7 @@ Escribe **.menu** para ver todos.
 - `.ia anuncio descripción` → escribe un anuncio listo; respóndelo con `.setspam N` para guardarlo.
 - `.ia variantes N [cantidad]` → 5 (o las que pidas, máx. 10) versiones del anuncio del slot N; el bot las rota en cada envío.
 - `.autoia info …` (precios y reglas) + `.autoia on/off` → vendedor que contesta solo a clientes por privado; si alguien quiere comprar o pide una persona, te avisa.
+- `.autoia pago (datos)` → la cuenta para cobrar. La IA da *solo* esa y nunca las viejas que vengan en la info. `.autoia pago borrar` para quitarla.
 - Sin límite de uso en el bot. Si Google se queda sin saldo/cuota o la clave falla: «🤖 La IA no está disponible. Vuelve a pagarme, no seas jochis 😒». La autorespuesta en ese caso no contesta nada (y avisa en consola).
 
 ## 🆕 v7.34 (IA para todos los servidores, sola)
