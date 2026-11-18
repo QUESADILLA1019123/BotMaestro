@@ -362,3 +362,26 @@ Escribe **.menu** para ver todos.
 
 ## 🆕 v7.62 (.pausa)
 - `.pausa 2h` / `.pausa 30m` / `.pausa hasta 8am` / `.pausa hasta mañana 9am` → no sale ningún anuncio hasta esa hora (hora de México); si había una ronda a medias se detiene y al terminar la pausa sigue donde se quedó. `.pausa off` la quita. `.pausa` solo dice hasta cuándo.
+
+
+---
+
+## 🛒 Vender con tu tienda web (clandesshop.com)
+
+Cada número del bot se puede conectar a **una tienda**. Así el vendedor IA (solo por privado; en grupos no contesta nada) usa tu **catálogo, precios y stock reales** y ve el **saldo y los pedidos reales** de cada cliente.
+
+1. En el panel de tu tienda: **☰ → Bot de WhatsApp → generar llave** (empieza con `bk_live_`).
+2. En el chat del bot: `.tiendaweb bk_live_…` (el mensaje con la llave se borra solo).
+3. Enciende el vendedor: `.autoia on`.
+
+Cómo vende:
+- El cliente confirma qué quiere → el bot le manda el total y una **referencia de pago**.
+- **Solo cuando el pago se confirma** (aviso del banco, o tú lo apruebas en tu panel → **Recargas**) el bot compra en la tienda y le entrega solito.
+- Si el cliente ya tiene saldo en la tienda, se le entrega al instante.
+- Sin pago confirmado **no se entrega nada**, aunque mande captura.
+
+| Comando | Para qué |
+|---|---|
+| `.tiendaweb` | Ver si está conectado y quién espera pago |
+| `.tiendaweb bk_live_…` | Conectar este número a tu tienda |
+| `.tiendaweb off` | Desconectar |
