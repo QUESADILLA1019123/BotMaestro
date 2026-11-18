@@ -371,7 +371,7 @@ Escribe **.menu** para ver todos.
 Cada número del bot se puede conectar a **una tienda**. Así el vendedor IA (solo por privado; en grupos no contesta nada) usa tu **catálogo, precios y stock reales** y ve el **saldo y los pedidos reales** de cada cliente.
 
 1. En el panel de tu tienda: **☰ → Bot spam → generar llave** (hasta 2 bots por tienda; empieza con `bk_spam_`).
-2. En el chat del bot: `.tiendaweb bk_spam_…` (el mensaje con la llave se borra solo).
+2. En el chat del bot: `.llave_tienda_spam bk_spam_…` (el mensaje con la llave se borra solo).
 3. Enciende el vendedor: `.autoia on`.
 
 Cómo vende:
@@ -382,6 +382,6 @@ Cómo vende:
 
 | Comando | Para qué |
 |---|---|
-| `.tiendaweb` | Ver si está conectado y quién espera pago |
-| `.tiendaweb bk_spam_…` | Conectar este número a tu tienda |
-| `.tiendaweb off` | Desconectar |
+| `.llave_tienda_spam` | Ver si está conectado y quién espera pago |
+| `.llave_tienda_spam bk_spam_…` | Conectar este número a tu tienda |
+| `.llave_tienda_spam off` | Desconectar |
