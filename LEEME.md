@@ -391,3 +391,7 @@ Cómo vende:
 - `.pedidos` → los pedidos por entregar (🟡), los que estás haciendo tú (🔵) y las compras de la tienda (⏳ esperan pago · 📦 ya pagaron, esperan tu OK).
 - `.cancelar N` (o `.cancelar #N`) → el bot ya no lo entrega solo, lo haces tú. Al cliente le dice: «Pedido en proceso, espere un momento por favor». Luego `.entregado N`.
 - `.aprobar on/off` → (prendido de fábrica) antes de entregar algo te llega a tu Telegram de la tienda con «✅ Entregar» / «✋ Lo hago yo». Los pedidos a mano llegan con «✅ Ya lo entregué» y el bot le avisa al cliente.
+
+## 🆕 v7.90 (carpeta del bot que desaparecía)
+- Arreglo: `.setspam` con foto/video daba «ENOENT: no such file or directory … /media/…» cuando la carpeta del número se había borrado (limpieza del hosting, etc.). Ahora el bot vuelve a crear su carpeta al guardar anuncios, configuración y sesión.
+- Al actualizar: sube `lib/bot.js`, `lib/comandos.js`, `lib/canal.js`, `lib/gestor.js`, `lib/version.js` (o «Actualizar todos los servidores»).
