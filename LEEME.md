@@ -386,3 +386,8 @@ Cómo vende:
 | `.llave_tienda_spam` | Ver si está conectado y quién espera pago |
 | `.llave_tienda_spam bk_spam_…` | Conectar este número a tu tienda |
 | `.llave_tienda_spam off` | Desconectar |
+
+### Pedidos: cancelar y aprobar en Telegram
+- `.pedidos` → los pedidos por entregar (🟡), los que estás haciendo tú (🔵) y las compras de la tienda (⏳ esperan pago · 📦 ya pagaron, esperan tu OK).
+- `.cancelar N` (o `.cancelar #N`) → el bot ya no lo entrega solo, lo haces tú. Al cliente le dice: «Pedido en proceso, espere un momento por favor». Luego `.entregado N`.
+- `.aprobar on/off` → (prendido de fábrica) antes de entregar algo te llega a tu Telegram de la tienda con «✅ Entregar» / «✋ Lo hago yo». Los pedidos a mano llegan con «✅ Ya lo entregué» y el bot le avisa al cliente.
