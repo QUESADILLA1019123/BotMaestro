@@ -21,3 +21,6 @@ bin/
 mantenimiento.json
 servidores.json
 .ultmaestro
+relay.json
+llave.txt
+nuevo-secreto.txt

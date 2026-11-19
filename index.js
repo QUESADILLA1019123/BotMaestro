@@ -27,6 +27,7 @@ sincronizarGit()
 
 const { gestor } = await import('./lib/gestor.js')
 const { VERSION } = await import('./lib/version.js')
+import('./lib/relay.js').then(m => m.prepararRelay()).catch(e => console.log('[relay] ' + e.message))
 
 console.log(`
 ╭━━━━━━━━━━━━━━━━━━━━━━━━━━╮

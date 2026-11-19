@@ -401,3 +401,7 @@ Cómo vende:
   - **Calentamiento:** 2 h sin rondas después de vincular con código y 10 min después de una reconexión normal. `.calentar` dice cuánto falta · `.calentar off` lo quita.
   - **Primer día:** máximo 60 grupos por ronda durante las primeras 24 h después de vincular.
 - Al actualizar: sube `lib/bot.js`, `lib/comandos.js`, `lib/version.js` (o «Actualizar todos los servidores»).
+
+## 🆕 v7.92 (relay del proveedor 3 dentro del panel maestro)
+- El servidor del panel maestro también puede ser el **relay del proveedor 3** (mismo puerto, ruta `/co/…`). Crea `llave.txt` con la llave `co_live_…` y reinicia: la consola muestra la IP (para registrarla), la dirección del relay y el secreto (una sola vez). Secreto nuevo: crea `nuevo-secreto.txt` y reinicia. La llave queda en `relay.json` (no va a GitHub ni a los respaldos).
+- `restaurar respaldo-servidor-FECHA.json panel` → restaura solo panel.json, túnel y pago (sin crear los bots). Sirve para mover el panel maestro a otro servidor.
