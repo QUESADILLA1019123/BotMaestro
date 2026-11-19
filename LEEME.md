@@ -395,3 +395,9 @@ Cómo vende:
 ## 🆕 v7.90 (carpeta del bot que desaparecía)
 - Arreglo: `.setspam` con foto/video daba «ENOENT: no such file or directory … /media/…» cuando la carpeta del número se había borrado (limpieza del hosting, etc.). Ahora el bot vuelve a crear su carpeta al guardar anuncios, configuración y sesión.
 - Al actualizar: sube `lib/bot.js`, `lib/comandos.js`, `lib/canal.js`, `lib/gestor.js`, `lib/version.js` (o «Actualizar todos los servidores»).
+
+## 🆕 v7.91 (números que se desconectaban al vincularlos)
+- Si un número recién vinculado manda de golpe a cientos de grupos, WhatsApp cierra la sesión («Sesión cerrada desde el teléfono»). Ahora:
+  - **Calentamiento:** 2 h sin rondas después de vincular con código y 10 min después de una reconexión normal. `.calentar` dice cuánto falta · `.calentar off` lo quita.
+  - **Primer día:** máximo 60 grupos por ronda durante las primeras 24 h después de vincular.
+- Al actualizar: sube `lib/bot.js`, `lib/comandos.js`, `lib/version.js` (o «Actualizar todos los servidores»).
