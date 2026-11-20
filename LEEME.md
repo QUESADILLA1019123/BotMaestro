@@ -405,3 +405,6 @@ Cómo vende:
 ## 🆕 v7.92 (relay del proveedor 3 dentro del panel maestro)
 - El servidor del panel maestro también puede ser el **relay del proveedor 3** (mismo puerto, ruta `/co/…`). Crea `llave.txt` con la llave `co_live_…` y reinicia: la consola muestra la IP (para registrarla), la dirección del relay y el secreto (una sola vez). Secreto nuevo: crea `nuevo-secreto.txt` y reinicia. La llave queda en `relay.json` (no va a GitHub ni a los respaldos).
 - `restaurar respaldo-servidor-FECHA.json panel` → restaura solo panel.json, túnel y pago (sin crear los bots). Sirve para mover el panel maestro a otro servidor.
+
+## 🆕 v7.93
+- `.calentar` ahora también dice cuántas horas le quedan al límite de 60 grupos del primer día, y `.calentar off` quita las dos cosas (espera y límite).
