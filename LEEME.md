@@ -408,3 +408,7 @@ Cómo vende:
 
 ## 🆕 v7.93
 - `.calentar` ahora también dice cuántas horas le quedan al límite de 60 grupos del primer día, y `.calentar off` quita las dos cosas (espera y límite).
+
+## 🆕 v7.94 (seguridad)
+- La clave del panel ya no sale completa en la consola (se ve como `th••••ab`). Para verla escribe **clave** en la consola.
+- El secreto del relay del proveedor 3 ya no se imprime: queda en el archivo `secreto-relay.txt` (Archivos del servidor) y ese archivo se borra solo a los 30 minutos.
