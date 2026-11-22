@@ -412,3 +412,6 @@ Cómo vende:
 ## 🆕 v7.94 (seguridad)
 - La clave del panel ya no sale completa en la consola (se ve como `th••••ab`). Para verla escribe **clave** en la consola.
 - El secreto del relay del proveedor 3 ya no se imprime: queda en el archivo `secreto-relay.txt` (Archivos del servidor) y ese archivo se borra solo a los 30 minutos.
+
+## 🆕 v7.95
+- Arreglo: `.setslot` respondiendo a una foto/video daba «No valid media URL or directPath present in message». Ahora el bot usa el mensaje original (los guarda al recibirlos) o le pide a WhatsApp que lo vuelva a subir.
