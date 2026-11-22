@@ -413,6 +413,9 @@ Cómo vende:
 - La clave del panel ya no sale completa en la consola (se ve como `th••••ab`). Para verla escribe **clave** en la consola.
 - El secreto del relay del proveedor 3 ya no se imprime: queda en el archivo `secreto-relay.txt` (Archivos del servidor) y ese archivo se borra solo a los 30 minutos.
 
+## 🆕 v8.00
+- **Límite de WhatsApp ya no tira la ronda:** si WhatsApp frena por velocidad (rate-overlimit), el bot espera 15 min y sigue con los grupos que faltaron (si vuelve a pasar: 30 y luego 60 min). Antes se perdían hasta la siguiente ronda. Si es *número restringido*, sí se corta como antes.
+
 ## 🆕 v7.99
 - **Vendedor IA ya no interrumpe la venta con la cuenta web:** solo pregunta "¿ya tienes cuenta en la tienda?" cuando el cliente ya terminó su compra (o si pregunta por su saldo/pedidos), y no confunde el "sí" de comprar con un "sí" a la cuenta.
 
