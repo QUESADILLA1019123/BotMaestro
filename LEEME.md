@@ -413,6 +413,9 @@ Cómo vende:
 - La clave del panel ya no sale completa en la consola (se ve como `th••••ab`). Para verla escribe **clave** en la consola.
 - El secreto del relay del proveedor 3 ya no se imprime: queda en el archivo `secreto-relay.txt` (Archivos del servidor) y ese archivo se borra solo a los 30 minutos.
 
+## 🆕 v7.99
+- **Vendedor IA ya no interrumpe la venta con la cuenta web:** solo pregunta "¿ya tienes cuenta en la tienda?" cuando el cliente ya terminó su compra (o si pregunta por su saldo/pedidos), y no confunde el "sí" de comprar con un "sí" a la cuenta.
+
 ## 🆕 v7.98
 - **`.autoia recuperar todo`**: junta la información del vendedor IA de todos los respaldos sin repetir; lo más nuevo queda abajo (si hay precios repetidos, manda el más reciente).
 
