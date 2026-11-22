@@ -413,6 +413,9 @@ Cómo vende:
 - La clave del panel ya no sale completa en la consola (se ve como `th••••ab`). Para verla escribe **clave** en la consola.
 - El secreto del relay del proveedor 3 ya no se imprime: queda en el archivo `secreto-relay.txt` (Archivos del servidor) y ese archivo se borra solo a los 30 minutos.
 
+## 🆕 v8.03
+- El vendedor IA recibe el **link exacto** de tu tienda conectada y lo copia tal cual (antes a veces lo escribía sin guiones: /serviciosvip).
+
 ## 🆕 v8.02
 - Si el cliente termina comprando **él mismo en la web** lo que el bot le cotizó, el bot lo detecta (en ~2 min), deja de esperar ese pago y lo quita de *Compras de la tienda esperando pago*. Ya no le dice después "no me llegó el pago".
 
