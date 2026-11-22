@@ -413,5 +413,9 @@ Cómo vende:
 - La clave del panel ya no sale completa en la consola (se ve como `th••••ab`). Para verla escribe **clave** en la consola.
 - El secreto del relay del proveedor 3 ya no se imprime: queda en el archivo `secreto-relay.txt` (Archivos del servidor) y ese archivo se borra solo a los 30 minutos.
 
+## 🆕 v7.96
+- **Vendedor IA ya no contesta dos veces** cuando el cliente manda varios mensajes seguidos: si todavía le está contestando, espera a terminar y luego responde lo nuevo (ya viendo lo que le dijo).
+- **Un solo precio por producto:** si el producto está en tu tienda conectada, siempre usa el precio de la tienda (aunque en `.autoia info` tengas otro) y no le da dos precios distintos al mismo cliente.
+
 ## 🆕 v7.95
 - Arreglo: `.setslot` respondiendo a una foto/video daba «No valid media URL or directPath present in message». Ahora el bot usa el mensaje original (los guarda al recibirlos) o le pide a WhatsApp que lo vuelva a subir.
