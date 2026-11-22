@@ -413,6 +413,11 @@ Cómo vende:
 - La clave del panel ya no sale completa en la consola (se ve como `th••••ab`). Para verla escribe **clave** en la consola.
 - El secreto del relay del proveedor 3 ya no se imprime: queda en el archivo `secreto-relay.txt` (Archivos del servidor) y ese archivo se borra solo a los 30 minutos.
 
+## 🆕 v7.97
+- **`.autoia deshacer`**: regresa la información anterior del vendedor IA (por si usaste `.autoia info` y se reemplazó todo).
+- **`.autoia recuperar`**: muestra cuánta información había en cada respaldo diario; `.autoia recuperar 2026-11-21` la regresa (solo la info, lo demás no cambia).
+- `.autoia info` ahora avisa cuando reemplaza una información grande.
+
 ## 🆕 v7.96
 - **Vendedor IA ya no contesta dos veces** cuando el cliente manda varios mensajes seguidos: si todavía le está contestando, espera a terminar y luego responde lo nuevo (ya viendo lo que le dijo).
 - **Un solo precio por producto:** si el producto está en tu tienda conectada, siempre usa el precio de la tienda (aunque en `.autoia info` tengas otro) y no le da dos precios distintos al mismo cliente.
