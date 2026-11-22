@@ -413,6 +413,9 @@ Cómo vende:
 - La clave del panel ya no sale completa en la consola (se ve como `th••••ab`). Para verla escribe **clave** en la consola.
 - El secreto del relay del proveedor 3 ya no se imprime: queda en el archivo `secreto-relay.txt` (Archivos del servidor) y ese archivo se borra solo a los 30 minutos.
 
+## 🆕 v8.02
+- Si el cliente termina comprando **él mismo en la web** lo que el bot le cotizó, el bot lo detecta (en ~2 min), deja de esperar ese pago y lo quita de *Compras de la tienda esperando pago*. Ya no le dice después "no me llegó el pago".
+
 ## 🆕 v8.01
 - `.entregado` acepta `#43` o `N43`, y si el número es una **compra de la tienda web esperando pago** te dice qué hacer (aprobar la referencia en Panel → Recargas, o `.cancelar` para hacerlo tú).
 
