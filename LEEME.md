@@ -413,6 +413,9 @@ Cómo vende:
 - La clave del panel ya no sale completa en la consola (se ve como `th••••ab`). Para verla escribe **clave** en la consola.
 - El secreto del relay del proveedor 3 ya no se imprime: queda en el archivo `secreto-relay.txt` (Archivos del servidor) y ese archivo se borra solo a los 30 minutos.
 
+## 🆕 v8.01
+- `.entregado` acepta `#43` o `N43`, y si el número es una **compra de la tienda web esperando pago** te dice qué hacer (aprobar la referencia en Panel → Recargas, o `.cancelar` para hacerlo tú).
+
 ## 🆕 v8.00
 - **Límite de WhatsApp ya no tira la ronda:** si WhatsApp frena por velocidad (rate-overlimit), el bot espera 15 min y sigue con los grupos que faltaron (si vuelve a pasar: 30 y luego 60 min). Antes se perdían hasta la siguiente ronda. Si es *número restringido*, sí se corta como antes.
 
