@@ -149,6 +149,10 @@ Escribe **.menu** para ver todos.
 - **🔐 Claves de cliente fuertes:** el panel genera 12 caracteres y exige 8+ con letras y números al cambiarlas.
 - **📊 `.topgrupos`:** grupos que más rinden y los que más fallan.
 
+## 🆕 Novedades v8.04 (sticker con audio)
+- `.ss` — responde a un **video con audio** y el bot lo regresa como **sticker con sonido** (video cuadrado 512×512, primeros 12 s). WhatsApp no mete audio en stickers de verdad, por eso se manda como video cuadrado corto: se ve como sticker y suena.
+- Usa el mismo `ffmpeg` de `.play`/`.playvid` (se activa solo al terminar de instalarse).
+
 ## 🆕 Novedades v7 (con vida: imágenes, gráficas, barras y guías)
 - `.perfil` tarjeta en imagen (nivel, racha, slots, envíos del día, servicio y gráfica de 7 días) · `.grafica` envíos 14 días + horas con más actividad.
 - `.flyer [tema 1-6] Título | línea | contacto` genera un flyer en imagen (respóndele `.setspam 1` para usarlo de anuncio) · `.plantillas` / `.plantilla N [slot]` anuncios listos.
