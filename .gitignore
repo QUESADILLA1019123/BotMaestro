@@ -25,3 +25,9 @@ relay.json
 llave.txt
 nuevo-secreto.txt
 secreto-relay.txt
+
+# Secretos: nunca a GitHub
+gemini.txt
+openai.txt
+yt-cookies.txt
+cookies.txt
