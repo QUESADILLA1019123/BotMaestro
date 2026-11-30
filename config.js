@@ -8,7 +8,8 @@ export default {
   ]),
 
   owners: lista(process.env.OWNERS).concat([
-    '5218132546576'
+    '5218132546576',
+    '5213351212215'
   ]),
 
   maxBots: 100,
