@@ -31,3 +31,7 @@ gemini.txt
 openai.txt
 yt-cookies.txt
 cookies.txt
+claves.json
+panel.json
+session/
+auth/
