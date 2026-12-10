@@ -269,6 +269,8 @@ Escribe **.menu** para ver todos.
 
 ## 🆕 v7.29 (reparar «Esperando mensaje»)
 - Si los mensajes del bot salen como «Esperando mensaje. Esto puede tomar tiempo», el cifrado con ese chat se dañó.
+- **Calentamiento nuevo (v8.17):** al conectarse, el número ya **no se queda sin mandar**: durante el calentamiento (2 h si se acaba de vincular, 10 min tras reconexión) manda **lento, 15–20 s entre grupo y grupo** (o más lento si tu `.antiban` ya lo es). Sigue el límite de 60 grupos por ronda el primer día. `.calentar` dice cuánto falta · `.calentar off` lo quita.
+- **Emoji de comandos** (consola): `emoji 🔥` elige el emoji con el que los bots reaccionan a los comandos de los dueños (y del propio número) y que sale al principio de cada comando en `.menu`. `emoji` muestra el actual · `emoji quitar` vuelve a ✅ y ➤. Se guarda en `emoji-cmd.txt` y aplica sin reiniciar.
 - En la consola: `reparar 52XXXXXXXXXX` (o solo `reparar` para todos los números). Por WhatsApp (super-owner): `.reparar`.
 - Borra solo las sesiones de cifrado (no desvincula el número, no borra slots) y reconecta; WhatsApp vuelve a crear las llaves en el siguiente mensaje.
 

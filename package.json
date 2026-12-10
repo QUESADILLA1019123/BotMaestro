@@ -1,6 +1,6 @@
 {
   "name": "bot-maestro",
-  "version": "8.16.0",
+  "version": "8.17.0",
   "description": "Bot Maestro: anuncios programados a grupos de WhatsApp, multi-número (Baileys)",
   "main": "index.js",
   "type": "module",
