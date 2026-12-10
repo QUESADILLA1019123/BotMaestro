@@ -269,6 +269,7 @@ Escribe **.menu** para ver todos.
 
 ## 🆕 v7.29 (reparar «Esperando mensaje»)
 - Si los mensajes del bot salen como «Esperando mensaje. Esto puede tomar tiempo», el cifrado con ese chat se dañó.
+- **Botones de copiar (v8.20):** cualquier mensaje con CLABE, tarjeta o cuenta (por ejemplo el texto de `.setpago` en los avisos de vencimiento) sale con botones 📋 para copiar la CLABE, el nombre y el banco.
 - **Botones (v8.19):** el `.menu` trae una lista de secciones y «Menú completo»; `.verspam N` trae ▶️ Iniciar / ⏸️ Pausar · 🧪 Probar · 🗑️ Borrar (pide confirmar); `.kicktodos` y `.delbot` se confirman con botones. Si no se ven: `.botones off` (todo vuelve a texto).
 - **Calentamiento nuevo (v8.17):** al conectarse, el número ya **no se queda sin mandar**: durante el calentamiento (2 h si se acaba de vincular, 10 min tras reconexión) manda **lento, 15–20 s entre grupo y grupo** (o más lento si tu `.antiban` ya lo es). **v8.18:** se quitó el límite de 60 grupos del primer día; el calentamiento es solo el envío lento. `.calentar` dice cuánto falta · `.calentar off` lo quita.
 - **Emoji de comandos** (consola): `emoji 🔥` elige el emoji con el que los bots reaccionan a los comandos de los dueños (y del propio número) y que sale al principio de cada comando en `.menu`. `emoji` muestra el actual · `emoji quitar` vuelve a ✅ y ➤. Se guarda en `emoji-cmd.txt` y aplica sin reiniciar.
