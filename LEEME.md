@@ -269,7 +269,7 @@ Escribe **.menu** para ver todos.
 
 ## 🆕 v7.29 (reparar «Esperando mensaje»)
 - Si los mensajes del bot salen como «Esperando mensaje. Esto puede tomar tiempo», el cifrado con ese chat se dañó.
-- **v8.22:** la IA (*.ia*) ya sabe la fecha y la hora de Ciudad de México (y calcula la de otros lugares).
+- **v8.22:** IA más lista: *.ia* sabe la fecha y la hora de Ciudad de México, busca en Google lo actual (precios, dólar, noticias, resultados) y pone las fuentes, recuerda la plática 3 horas (*.ia nuevo* para empezar de cero), *.ia voz …* contesta también con nota de voz, y si respondes con *.ia* a una nota de voz te la escribe y resume; a un PDF, te lo resume.
 - **v8.21:** botón **📖 Guía** en el `.menu` y `.guia` con temas en lista (Empezar, Anuncios, Grupos, Cuidar tu número, Varios números, Tu cuenta, Si algo falla). En la consola también sirve `reaccion 🔥`. Los botones de copiar salen uno por mensaje (nombre y banco aparte), porque WhatsApp enseña uno solo por mensaje.
 - **Botones de copiar (v8.20):** cualquier mensaje con CLABE, tarjeta o cuenta (por ejemplo el texto de `.setpago` en los avisos de vencimiento) sale con botones 📋 para copiar la CLABE, el nombre y el banco.
 - **Botones (v8.19):** el `.menu` trae una lista de secciones y «Menú completo»; `.verspam N` trae ▶️ Iniciar / ⏸️ Pausar · 🧪 Probar · 🗑️ Borrar (pide confirmar); `.kicktodos` y `.delbot` se confirman con botones. Si no se ven: `.botones off` (todo vuelve a texto).
