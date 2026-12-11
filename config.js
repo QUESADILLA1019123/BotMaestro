@@ -21,7 +21,7 @@ export default {
     delayMinSeg: 8,
     delayMaxSeg: 20,
     jitterPct: 10,
-    maxEnviosGrupoDia: 12,
+    maxEnviosGrupoDia: 83,
     simularEscritura: true
   }
 }
